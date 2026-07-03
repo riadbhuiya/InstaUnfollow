@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 250px;
+    height: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#popup {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 10px;
+}
+
+#title {
+    margin: 0 0 10px 0;
+}
+
+/* Instagram CSS Linear Gradient Background */
+.gradient {
+  background: #833ab4;
+  background: linear-gradient(
+    to right,
+    #833ab4,#fd1d1d,#fcb045
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#input {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#start {
+    margin: 10px 0;
+    background-color: rgb(74, 93, 249);
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    color: white;
+}
+
+#start:hover {
+    background-color: rgb(66, 86, 236);
+    cursor: pointer;
+}

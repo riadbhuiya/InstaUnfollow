@@ -6,13 +6,13 @@
   "description": "Unfollow specified number of users.",
 
   "icons": {
-    "48": "icons/instaunfollow-48.png",
-    "96": "icons/instaunfollow-96.png"
+    "48": "icons/instaUnfollow-48.png",
+    "96": "icons/instaUnfollow-96.png"
   },
 
   "browser_specific_settings": {
     "gecko": {
-      "id": "instaunfollow@mozilla.org",
+      "id": "instaUnfollow@mozilla.org",
       "data_collection_permissions": {
         "required": ["none"]
       }
@@ -20,15 +20,15 @@
   },
 
   "action": {
-    "default_icon": "icons/instaunfollow-32.png",
-    "default_title": "Beastify",
-    "default_popup": "popup/choose_beast.html"
+    "default_icon": "icons/instaUnfollow-32.png",
+    "default_title": "InstaUnfollow",
+    "default_popup": "popup/popup.html"
   },
 
   "content_scripts": [
     {
       "matches": ["*://*.instagram.com/*"],
-      "js": ["instaunfollow.js"]
+      "js": ["instaUnfollow.js"]
     }
   ]
 }
